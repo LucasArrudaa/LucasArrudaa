@@ -1,12 +1,12 @@
 <div align="center">
 
-# Hi there, I'm Lucas Arruda 👋
+# Olá, eu sou o Lucas Arruda 👋
 
-### Junior QA Analyst @ Omnilink · Full-Stack Developer · Information Systems @ UNIFACISA
+### Analista de QA Júnior @ Omnilink · Desenvolvedor Full-Stack · Sistemas de Informação @ UNIFACISA
 
 <p>
-  <img src="https://img.shields.io/badge/Role-Junior%20QA%20Analyst%20%40%20Omnilink-1f6feb?style=for-the-badge" alt="Junior QA Analyst at Omnilink" />
-  <img src="https://img.shields.io/badge/Location-Campina%20Grande%2C%20PB-21262d?style=for-the-badge" alt="Campina Grande, PB" />
+  <img src="https://img.shields.io/badge/Cargo-QA%20J%C3%BAnior%20%40%20Omnilink-1f6feb?style=for-the-badge" alt="QA Júnior na Omnilink" />
+  <img src="https://img.shields.io/badge/Localiza%C3%A7%C3%A3o-Campina%20Grande%2C%20PB-21262d?style=for-the-badge" alt="Campina Grande, PB" />
 </p>
 
 <p>
@@ -25,19 +25,19 @@
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 Sobre Mim
 
-- 🧪 Currently working as a **Junior QA Analyst at Omnilink**, ensuring software quality across web applications, APIs, and database integrations.
-- 💻 **Full-Stack Developer** background with hands-on experience building web, mobile, and backend solutions — giving me a developer's perspective when designing test strategies, reproducing bugs, and validating end-to-end flows.
-- 🎓 Pursuing a Bachelor's degree in **Information Systems at UNIFACISA** (Campina Grande, PB).
-- 🎯 Focused on **Test Automation (E2E, API, Database & Load Testing)**, **CI/CD quality gates**, and clean, scalable software engineering.
-- ⚡ I enjoy turning complex problems into simple, reliable solutions.
+- 🧪 Atualmente trabalho como **Analista de QA Júnior na Omnilink**, garantindo a qualidade de software em aplicações web, APIs e integrações com bancos de dados.
+- 💻 Tenho base como **Desenvolvedor Full-Stack**, com experiência prática criando aplicações web, mobile e back-end — o que me dá uma visão técnica de código na hora de desenhar estratégias de teste, reproduzir bugs e validar fluxos de ponta a ponta.
+- 🎓 Graduando em **Sistemas de Informação na UNIFACISA** (Campina Grande, PB).
+- 🎯 Focado em **Automação de Testes (E2E, API, Banco de Dados e Carga)**, qualidade contínua em pipelines CI/CD e engenharia de software limpa e escalável.
+- ⚡ Curto transformar problemas complexos em soluções simples e confiáveis.
 
 ---
 
-### 🛠️ Tech Stack & QA Arsenal
+### 🛠️ Stack & Ferramentas de QA
 
-#### 🧪 QA, Testing & Quality Engineering
+#### 🧪 QA, Testes & Qualidade de Software
 <p>
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
@@ -49,7 +49,7 @@
   <img src="https://img.shields.io/badge/Chrome%20DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome DevTools" />
 </p>
 
-#### 🧩 Languages
+#### 🧩 Linguagens
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -60,7 +60,7 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
-#### 🎨 Frontend & Mobile
+#### 🎨 Front-end & Mobile
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
@@ -70,7 +70,7 @@
   <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA" />
 </p>
 
-#### ⚙️ Backend & APIs
+#### ⚙️ Back-end & APIs
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
@@ -78,7 +78,7 @@
   <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
 </p>
 
-#### 🗄️ Databases, Cloud & DevOps
+#### 🗄️ Bancos de Dados, Cloud & DevOps
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
@@ -93,14 +93,14 @@
 
 ---
 
-### 🚀 What I'm Working On
+### 🚀 O que estou desenvolvendo e estudando
 
-- 🔍 **Quality Assurance & Test Automation**: E2E suites with Playwright, automated API validation with Postman/Newman, SQL data integrity checks, load testing with k6, and test reporting with Allure.
-- 🌐 **Full-Stack Web & Mobile Applications**: Modern apps with React, TypeScript, Vite, Tailwind CSS, React Native/Expo, Node.js/Express, Java/Spring Boot, and Supabase.
-- 🧩 **Developer & Browser Tooling**: Chrome Extensions (Manifest V3), PWAs, and workflow automations.
+- 🔍 **Garantia de Qualidade & Automação de Testes**: Suítes E2E com Playwright, testes automatizados de API com Postman/Newman, validações de integridade em SQL, testes de carga com k6 e relatórios com Allure.
+- 🌐 **Aplicações Web & Mobile Full-Stack**: Projetos modernos com React, TypeScript, Vite, Tailwind CSS, React Native/Expo, Node.js/Express, Java/Spring Boot e Supabase.
+- 🧩 **Ferramentas & Automações**: Extensões para Chrome (Manifest V3), PWAs e automações de fluxo de trabalho.
 
 ---
 
 <div align="center">
-  <sub>Always learning, testing, and building better software. 🚀</sub>
+  <sub>Sempre aprendendo, testando e construindo software de qualidade. 🚀</sub>
 </div>
